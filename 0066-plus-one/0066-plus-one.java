@@ -11,7 +11,7 @@ class Solution {
                 digits[i] = 0;
             }
         }
-        int[] result = new int[digits.length + 1];
+        int[] result = new int[n + 1];
         result[0] = 1;
 
         return result;
