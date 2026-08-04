@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/swara03965/LeetCode/tree/master/0724-find-pivot-index) |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/swara03965/LeetCode/tree/master/3820-number-of-unique-xor-triplets-ii) |
+| [4107-find-missing-elements](https://github.com/swara03965/LeetCode/tree/master/4107-find-missing-elements) |
 | [4252-first-unique-even-element](https://github.com/swara03965/LeetCode/tree/master/4252-first-unique-even-element) |
 ## Hash Table
 |  |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/swara03965/LeetCode/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/swara03965/LeetCode/tree/master/0268-missing-number) |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
+| [4107-find-missing-elements](https://github.com/swara03965/LeetCode/tree/master/4107-find-missing-elements) |
 | [4252-first-unique-even-element](https://github.com/swara03965/LeetCode/tree/master/4252-first-unique-even-element) |
 ## Two Pointers
 |  |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/swara03965/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/swara03965/LeetCode/tree/master/0016-3sum-closest) |
 | [0268-missing-number](https://github.com/swara03965/LeetCode/tree/master/0268-missing-number) |
+| [4107-find-missing-elements](https://github.com/swara03965/LeetCode/tree/master/4107-find-missing-elements) |
 ## Counting
 |  |
 | ------- |
