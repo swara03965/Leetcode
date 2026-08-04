@@ -11,6 +11,11 @@ class Solution {
             max = Math.max(max, num);
         }
         
+        int[] arr = new int[max + 1];
+        for(int i : nums){
+            arr[i]++;
+        }
+
         List<Integer> ans = new ArrayList<>();
         for (int i = min; i <= max; i++) {
             if (!set.contains(i)) {
@@ -18,6 +23,6 @@ class Solution {
         }
     }
     return ans;
-    
+
     }
 }
