@@ -10,11 +10,6 @@ class Solution {
             min = Math.min(min, num);
             max = Math.max(max, num);
         }
-        
-        int[] arr = new int[max + 1];
-        for(int i : nums){
-            arr[i]++;
-        }
 
         List<Integer> ans = new ArrayList<>();
         for (int i = min; i <= max; i++) {
