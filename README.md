@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/swara03965/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/swara03965/LeetCode/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/swara03965/LeetCode/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/swara03965/LeetCode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/swara03965/LeetCode/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/swara03965/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/swara03965/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -104,9 +105,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/swara03965/LeetCode/tree/master/0054-spiral-matrix) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/swara03965/LeetCode/tree/master/0054-spiral-matrix) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
 <!---LeetCode Topics End-->
