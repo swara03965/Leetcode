@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/swara03965/LeetCode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/swara03965/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/swara03965/LeetCode/tree/master/0027-remove-element) |
+| [0048-rotate-image](https://github.com/swara03965/LeetCode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/swara03965/LeetCode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/swara03965/LeetCode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/swara03965/LeetCode/tree/master/0066-plus-one) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/swara03965/LeetCode/tree/master/0007-reverse-integer) |
+| [0048-rotate-image](https://github.com/swara03965/LeetCode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/swara03965/LeetCode/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/swara03965/LeetCode/tree/master/0268-missing-number) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/swara03965/LeetCode/tree/master/3820-number-of-unique-xor-triplets-ii) |
@@ -106,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/swara03965/LeetCode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/swara03965/LeetCode/tree/master/0054-spiral-matrix) |
 | [0898-transpose-matrix](https://github.com/swara03965/LeetCode/tree/master/0898-transpose-matrix) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
