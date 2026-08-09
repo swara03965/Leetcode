@@ -1,9 +1,5 @@
 class Solution {
     public int[][] transpose(int[][] matrix) {
-        
-        if(matrix == null || matrix.length == 0){
-            return new int[0][0];
-        }
 
         //Original Array :
         int TotalRows = matrix.length;
