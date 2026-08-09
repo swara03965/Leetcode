@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/swara03965/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/swara03965/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0724-find-pivot-index](https://github.com/swara03965/LeetCode/tree/master/0724-find-pivot-index) |
+| [0898-transpose-matrix](https://github.com/swara03965/LeetCode/tree/master/0898-transpose-matrix) |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/swara03965/LeetCode/tree/master/3820-number-of-unique-xor-triplets-ii) |
@@ -106,10 +107,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/swara03965/LeetCode/tree/master/0054-spiral-matrix) |
+| [0898-transpose-matrix](https://github.com/swara03965/LeetCode/tree/master/0898-transpose-matrix) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/swara03965/LeetCode/tree/master/0054-spiral-matrix) |
+| [0898-transpose-matrix](https://github.com/swara03965/LeetCode/tree/master/0898-transpose-matrix) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
 <!---LeetCode Topics End-->
