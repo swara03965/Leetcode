@@ -3,42 +3,50 @@ class Solution {
         
         List<Integer> result = new ArrayList<>();
 
-        int top = 0;
-        int bottom = matrix.length - 1;
-        int left = 0;
-        int right = matrix[0].length - 1;
+        int m = matrix.length;
+        int n = matrix[0].length;
 
-        while (top <= bottom && left <= right) {
+        int StartingRow = 0;
+        int StartingCol = 0;
+        int EndingRow = m - 1;
+        int EndingCol = n - 1;
 
-            // Left -> Right
-            for (int col = left; col <= right; col++) {
-                result.add(matrix[top][col]);
+        while (StartingRow <= EndingRow && StartingCol <= EndingCol) {
+            
+            //From left to right --> row-wise from startingcol to endingcol
+            for(int col = StartingCol; col <= EndingCol; col++){
+                result.add(matrix[StartingRow][col]);
             }
-            top++;
-
-            // Top -> Bottom
-            for (int row = top; row <= bottom; row++) {
-                result.add(matrix[row][right]);
+            StartingRow++;
+            
+            //From top to bottom --> Col-wise from startingrow to endingrow
+            for(int row = StartingRow; row <= EndingRow; row++){
+                result.add(matrix[row][EndingCol]);
             }
-            right--;
+            EndingCol--;
+            
 
-            // Right -> Left
-            if (top <= bottom) {
-                for (int col = right; col >= left; col--) {
-                    result.add(matrix[bottom][col]);
-                }
-                bottom--;
+            //From right to left --> row-wise from endingcol to startingcol 
+            //first check if there is any endingrow to print 
+            if(StartingRow <= EndingRow){
+
+            for(int col = EndingCol; col >= StartingCol; col--){
+                result.add(matrix[EndingRow][col]);
+            }
+            EndingRow--;
+
             }
 
-            // Bottom -> Top
-            if (left <= right) {
-                for (int row = bottom; row >= top; row--) {
-                    result.add(matrix[row][left]);
-                }
-                left++;
+            //From bottom to top --> col-wise from  Endingrow to startingrow
+            //first check if any endingrow to print
+            if(StartingCol <= EndingCol){
+
+            for(int row = EndingRow; row >= StartingRow; row--){
+                result.add(matrix[row][StartingCol]);
+            }
+            StartingCol++;
             }
         }
-
         return result;
     }
 }
