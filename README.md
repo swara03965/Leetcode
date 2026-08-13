@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/swara03965/LeetCode/tree/master/0724-find-pivot-index) |
 | [0792-binary-search](https://github.com/swara03965/LeetCode/tree/master/0792-binary-search) |
 | [0898-transpose-matrix](https://github.com/swara03965/LeetCode/tree/master/0898-transpose-matrix) |
+| [1319-unique-number-of-occurrences](https://github.com/swara03965/LeetCode/tree/master/1319-unique-number-of-occurrences) |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/swara03965/LeetCode/tree/master/3820-number-of-unique-xor-triplets-ii) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/swara03965/LeetCode/tree/master/0001-two-sum) |
 | [0268-missing-number](https://github.com/swara03965/LeetCode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/swara03965/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [1319-unique-number-of-occurrences](https://github.com/swara03965/LeetCode/tree/master/1319-unique-number-of-occurrences) |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
 | [4107-find-missing-elements](https://github.com/swara03965/LeetCode/tree/master/4107-find-missing-elements) |
 | [4252-first-unique-even-element](https://github.com/swara03965/LeetCode/tree/master/4252-first-unique-even-element) |
