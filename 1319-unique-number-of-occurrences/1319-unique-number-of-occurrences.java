@@ -1,76 +1,25 @@
 class Solution {
-
-    static int getLowerBound (int arr[],int target){
-
-        int n = arr.length;
-        int s = 0;
-        int e = n-1;
-        int ans = n;
-        
-        while(s<=e){
-            int mid = (s + e)/2;
-
-            if(arr[mid] >= target){
-                ans = mid;
-                e = mid-1;
-            }
-
-            else{
-                s = mid+1;
-            }
-        }
-        return ans;
-    }
-
-    static int getUpperBound (int arr[],int target){
-
-        int n = arr.length;
-        int s = 0;
-        int e = n-1;
-        int ans = n;
-        
-        while(s<=e){
-            int mid = (s + e)/2;
-
-            if(arr[mid] <= target){
-                s = mid+1;
-            }
-
-            else{
-                ans = mid;
-                e = mid-1;
-            }
-        }
-        return ans;
-    }
-
     public boolean uniqueOccurrences(int[] arr) {
 
-        Arrays.sort(arr);
+        HashMap<Integer, Integer> map = new HashMap<>();
 
-        HashSet<Integer> frequencies = new HashSet<>();
+        // Count frequency
+        for (int num : arr) {
+            map.put(num, map.getOrDefault(num, 0) + 1);
+        }
 
-        int i = 0;
+        // Store frequencies
+        HashSet<Integer> set = new HashSet<>();
 
-        while (i < arr.length) {
+        for (int frequency : map.values()) {
 
-            int target = arr[i];
-
-            int LBIndex = getLowerBound(arr, target);
-            int UBIndex = getUpperBound(arr, target);
-
-            int count = UBIndex - LBIndex;
-
-            if (frequencies.contains(count)) {
+            if (set.contains(frequency)) {
                 return false;
             }
 
-            frequencies.add(count);
-
-            i = UBIndex;
+            set.add(frequency);
         }
 
         return true;
-
     }
 }
