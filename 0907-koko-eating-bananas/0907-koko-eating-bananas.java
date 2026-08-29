@@ -12,14 +12,12 @@ class Solution {
         while (low <= high) {
 
             int k = (low + high) / 2;
-
             long hours = 0;
 
             // Calculate total hours
             for (int pile : piles) {
                 hours += (pile + (long) k - 1) / k;
             }
-
             if (hours <= h) {
                 // k works, try smaller
                 high = k - 1;
@@ -28,7 +26,6 @@ class Solution {
                 low = k + 1;
             }
         }
-
         return low;
     }
 }
