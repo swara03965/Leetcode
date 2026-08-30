@@ -29,7 +29,8 @@ class Solution {
 
                 if (currentWeight + weight <= mid) {
                     currentWeight += weight;
-                } else {
+                } 
+                else {
                     requiredDays++;
                     currentWeight = weight;
                 }
@@ -37,16 +38,13 @@ class Solution {
 
             // If we can ship within given days
             if (requiredDays <= days) {
-
                 ans = mid;
                 high = mid - 1;
-
-            } else {
-
+            } 
+            else {
                 low = mid + 1;
             }
         }
-
         return ans;
     }
 }
