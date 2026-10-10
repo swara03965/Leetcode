@@ -1,36 +1,46 @@
+
 class Solution {
     public double findMedianSortedArrays(int[] nums1, int[] nums2) {
 
         int m = nums1.length;
         int n = nums2.length;
 
-        int[] merged = new int[m + n];
+        int[] arr = new int[m + n];
 
         int i = 0, j = 0, k = 0;
 
+        // Merge both sorted arrays
         while (i < m && j < n) {
             if (nums1[i] < nums2[j]) {
-                merged[k++] = nums1[i++];
+                arr[k] = nums1[i];
+                i++;
             } else {
-                merged[k++] = nums2[j++];
+                arr[k] = nums2[j];
+                j++;
             }
+            k++;
         }
 
+        // Copy remaining elements
         while (i < m) {
-            merged[k++] = nums1[i++];
+            arr[k] = nums1[i];
+            i++;
+            k++;
         }
 
         while (j < n) {
-            merged[k++] = nums2[j++];
+            arr[k] = nums2[j];
+            j++;
+            k++;
         }
 
-        int length = merged.length;
-        int mid = length / 2;
+        // Find median
+        int mid = arr.length / 2;
 
-        if (length % 2 == 1) {
-            return merged[mid];
+        if (arr.length % 2 == 1) {
+            return arr[mid];
         } else {
-            return (merged[mid - 1] + merged[mid]) / 2.0;
+            return (arr[mid - 1] + arr[mid]) / 2.0;
         }
     }
 }
