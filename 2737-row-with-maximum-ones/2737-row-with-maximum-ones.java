@@ -1,6 +1,6 @@
 class Solution {
     public int[] rowAndMaximumOnes(int[][] mat) {
-        int max = -1;
+        int max = 0;
         int rowIndex = 0;
 
         //Iterate through cols
@@ -8,10 +8,8 @@ class Solution {
             int Onescount = 0;
  
         //Iterate through rows and find ones
-            for (int j = 0; j < mat[i].length; j++) {
-                if (mat[i][j] == 1) {
-                    Onescount++;
-                }
+            for (int j : mat[i]) {
+                Onescount += j;
             }
 
             if (Onescount > max) {
