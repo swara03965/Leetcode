@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1675-magnetic-force-between-two-balls](https://github.com/swara03965/LeetCode/tree/master/1675-magnetic-force-between-two-balls) |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
+| [2737-row-with-maximum-ones](https://github.com/swara03965/LeetCode/tree/master/2737-row-with-maximum-ones) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/swara03965/LeetCode/tree/master/3820-number-of-unique-xor-triplets-ii) |
 | [4107-find-missing-elements](https://github.com/swara03965/LeetCode/tree/master/4107-find-missing-elements) |
 | [4252-first-unique-even-element](https://github.com/swara03965/LeetCode/tree/master/4252-first-unique-even-element) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/swara03965/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0898-transpose-matrix](https://github.com/swara03965/LeetCode/tree/master/0898-transpose-matrix) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
+| [2737-row-with-maximum-ones](https://github.com/swara03965/LeetCode/tree/master/2737-row-with-maximum-ones) |
 ## Simulation
 |  |
 | ------- |
