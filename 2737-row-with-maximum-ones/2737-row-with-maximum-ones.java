@@ -3,17 +3,19 @@ class Solution {
         int max = -1;
         int rowIndex = 0;
 
+        //Iterate through cols
         for (int i = 0; i < mat.length; i++) {
-            int count = 0;
-
+            int Onescount = 0;
+ 
+        //Iterate through rows and find ones
             for (int j = 0; j < mat[i].length; j++) {
                 if (mat[i][j] == 1) {
-                    count++;
+                    Onescount++;
                 }
             }
 
-            if (count > max) {
-                max = count;
+            if (Onescount > max) {
+                max = Onescount;
                 rowIndex = i;
             }
         }
