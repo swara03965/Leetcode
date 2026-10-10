@@ -3,12 +3,13 @@ class Solution {
         int max = 0;
         int rowIndex = 0;
 
-        //Iterate through cols
+        //Iterate through rows
         for (int i = 0; i < mat.length; i++) {
             int Onescount = 0;
  
-        //Iterate through rows and find ones
+        //Iterate through elements in each rows rows
             for (int j : mat[i]) {
+                // Count ones in the current row
                 Onescount += j;
             }
 
