@@ -11,6 +11,7 @@ class Solution {
             for (int j : mat[i]) {
                 // Count ones in the current row
                 Onescount += j;
+                
             }
 
             if (Onescount > max) {
