@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
 | [2737-row-with-maximum-ones](https://github.com/swara03965/LeetCode/tree/master/2737-row-with-maximum-ones) |
+| [3242-count-elements-with-maximum-frequency](https://github.com/swara03965/LeetCode/tree/master/3242-count-elements-with-maximum-frequency) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/swara03965/LeetCode/tree/master/3820-number-of-unique-xor-triplets-ii) |
 | [4107-find-missing-elements](https://github.com/swara03965/LeetCode/tree/master/4107-find-missing-elements) |
 | [4252-first-unique-even-element](https://github.com/swara03965/LeetCode/tree/master/4252-first-unique-even-element) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/swara03965/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1319-unique-number-of-occurrences](https://github.com/swara03965/LeetCode/tree/master/1319-unique-number-of-occurrences) |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
+| [3242-count-elements-with-maximum-frequency](https://github.com/swara03965/LeetCode/tree/master/3242-count-elements-with-maximum-frequency) |
 | [4107-find-missing-elements](https://github.com/swara03965/LeetCode/tree/master/4107-find-missing-elements) |
 | [4252-first-unique-even-element](https://github.com/swara03965/LeetCode/tree/master/4252-first-unique-even-element) |
 ## Two Pointers
@@ -137,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
+| [3242-count-elements-with-maximum-frequency](https://github.com/swara03965/LeetCode/tree/master/3242-count-elements-with-maximum-frequency) |
 | [4252-first-unique-even-element](https://github.com/swara03965/LeetCode/tree/master/4252-first-unique-even-element) |
 ## Prefix Sum
 |  |
