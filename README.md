@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1319-unique-number-of-occurrences](https://github.com/swara03965/LeetCode/tree/master/1319-unique-number-of-occurrences) |
 | [1675-magnetic-force-between-two-balls](https://github.com/swara03965/LeetCode/tree/master/1675-magnetic-force-between-two-balls) |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
+| [2058-concatenation-of-array](https://github.com/swara03965/LeetCode/tree/master/2058-concatenation-of-array) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
 | [2737-row-with-maximum-ones](https://github.com/swara03965/LeetCode/tree/master/2737-row-with-maximum-ones) |
 | [3242-count-elements-with-maximum-frequency](https://github.com/swara03965/LeetCode/tree/master/3242-count-elements-with-maximum-frequency) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/swara03965/LeetCode/tree/master/0054-spiral-matrix) |
 | [0898-transpose-matrix](https://github.com/swara03965/LeetCode/tree/master/0898-transpose-matrix) |
+| [2058-concatenation-of-array](https://github.com/swara03965/LeetCode/tree/master/2058-concatenation-of-array) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
 ## Ternary Search
 |  |
