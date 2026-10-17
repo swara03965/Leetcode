@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/swara03965/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/swara03965/LeetCode/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/swara03965/LeetCode/tree/master/0287-find-the-duplicate-number) |
+| [0344-reverse-string](https://github.com/swara03965/LeetCode/tree/master/0344-reverse-string) |
 ## Math
 |  |
 | ------- |
@@ -226,4 +227,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0948-sort-an-array](https://github.com/swara03965/LeetCode/tree/master/0948-sort-an-array) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/swara03965/LeetCode/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
