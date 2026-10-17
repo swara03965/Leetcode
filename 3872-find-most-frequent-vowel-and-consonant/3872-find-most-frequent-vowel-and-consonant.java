@@ -1,23 +1,21 @@
 class Solution {
     public int maxFreqSum(String s) {
-        Map<Character,Integer> freq = new HashMap<>();
-        int con = 0, vow = 0;
+        int freq[]=new int[26];
 
-        for(char c : s.toCharArray()){
-            freq.put(c,freq.getOrDefault(c,0)+1);
+        int vowmax=0,conmax=0; 
+
+        for(int i=0;i<s.length();i++){
+            char ch=s.charAt(i);
+                freq[ch-'a']++;  
         }
-
-        for(Map.Entry<Character,Integer> entry : freq.entrySet()){
-            char ch = entry.getKey();
-            int count = entry.getValue();
-
-            if("aeiou".indexOf(ch) >= 0){
-                vow = Math.max(vow,count);
-            }
-            else{
-                con = Math.max(con,count);
-            }
+        for(int j=0;j<freq.length;j++){
+            if(j==0||j==4||j==8||j==14||j==20){
+                vowmax=Math.max(vowmax,freq[j]);
         }
-        return vow+con;
+        else{
+                conmax=Math.max(conmax,freq[j]);   
+        } 
+    }
+         return vowmax+conmax;       
     }
 }
