@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1319-unique-number-of-occurrences](https://github.com/swara03965/LeetCode/tree/master/1319-unique-number-of-occurrences) |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
 | [3242-count-elements-with-maximum-frequency](https://github.com/swara03965/LeetCode/tree/master/3242-count-elements-with-maximum-frequency) |
+| [3872-find-most-frequent-vowel-and-consonant](https://github.com/swara03965/LeetCode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [4107-find-missing-elements](https://github.com/swara03965/LeetCode/tree/master/4107-find-missing-elements) |
 | [4252-first-unique-even-element](https://github.com/swara03965/LeetCode/tree/master/4252-first-unique-even-element) |
 ## Two Pointers
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
 | [3242-count-elements-with-maximum-frequency](https://github.com/swara03965/LeetCode/tree/master/3242-count-elements-with-maximum-frequency) |
+| [3872-find-most-frequent-vowel-and-consonant](https://github.com/swara03965/LeetCode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 | [4252-first-unique-even-element](https://github.com/swara03965/LeetCode/tree/master/4252-first-unique-even-element) |
 ## Prefix Sum
 |  |
@@ -237,4 +239,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/swara03965/LeetCode/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/swara03965/LeetCode/tree/master/0541-reverse-string-ii) |
 | [0953-reverse-only-letters](https://github.com/swara03965/LeetCode/tree/master/0953-reverse-only-letters) |
+| [3872-find-most-frequent-vowel-and-consonant](https://github.com/swara03965/LeetCode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
 <!---LeetCode Topics End-->
