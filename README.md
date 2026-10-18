@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/swara03965/LeetCode/tree/master/0054-spiral-matrix) |
 | [0898-transpose-matrix](https://github.com/swara03965/LeetCode/tree/master/0898-transpose-matrix) |
+| [2021-remove-all-occurrences-of-a-substring](https://github.com/swara03965/LeetCode/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [2058-concatenation-of-array](https://github.com/swara03965/LeetCode/tree/master/2058-concatenation-of-array) |
 | [2728-sum-in-a-matrix](https://github.com/swara03965/LeetCode/tree/master/2728-sum-in-a-matrix) |
 ## Ternary Search
@@ -243,5 +244,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/swara03965/LeetCode/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/swara03965/LeetCode/tree/master/0541-reverse-string-ii) |
 | [0953-reverse-only-letters](https://github.com/swara03965/LeetCode/tree/master/0953-reverse-only-letters) |
+| [2021-remove-all-occurrences-of-a-substring](https://github.com/swara03965/LeetCode/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/swara03965/LeetCode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+## Stack
+|  |
+| ------- |
+| [2021-remove-all-occurrences-of-a-substring](https://github.com/swara03965/LeetCode/tree/master/2021-remove-all-occurrences-of-a-substring) |
 <!---LeetCode Topics End-->
