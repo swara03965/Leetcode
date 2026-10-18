@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/swara03965/LeetCode/tree/master/0041-first-missing-positive) |
 | [0268-missing-number](https://github.com/swara03965/LeetCode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/swara03965/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0567-permutation-in-string](https://github.com/swara03965/LeetCode/tree/master/0567-permutation-in-string) |
 | [1319-unique-number-of-occurrences](https://github.com/swara03965/LeetCode/tree/master/1319-unique-number-of-occurrences) |
 | [1848-sum-of-unique-elements](https://github.com/swara03965/LeetCode/tree/master/1848-sum-of-unique-elements) |
 | [3242-count-elements-with-maximum-frequency](https://github.com/swara03965/LeetCode/tree/master/3242-count-elements-with-maximum-frequency) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/swara03965/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/swara03965/LeetCode/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/swara03965/LeetCode/tree/master/0541-reverse-string-ii) |
+| [0567-permutation-in-string](https://github.com/swara03965/LeetCode/tree/master/0567-permutation-in-string) |
 | [0953-reverse-only-letters](https://github.com/swara03965/LeetCode/tree/master/0953-reverse-only-letters) |
 ## Math
 |  |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/swara03965/LeetCode/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/swara03965/LeetCode/tree/master/0541-reverse-string-ii) |
+| [0567-permutation-in-string](https://github.com/swara03965/LeetCode/tree/master/0567-permutation-in-string) |
 | [0953-reverse-only-letters](https://github.com/swara03965/LeetCode/tree/master/0953-reverse-only-letters) |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/swara03965/LeetCode/tree/master/2021-remove-all-occurrences-of-a-substring) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/swara03965/LeetCode/tree/master/3872-find-most-frequent-vowel-and-consonant) |
@@ -250,4 +253,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2021-remove-all-occurrences-of-a-substring](https://github.com/swara03965/LeetCode/tree/master/2021-remove-all-occurrences-of-a-substring) |
+## Sliding Window
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/swara03965/LeetCode/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
