@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/swara03965/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/swara03965/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/swara03965/LeetCode/tree/master/0189-rotate-array) |
+| [0231-power-of-two](https://github.com/swara03965/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/swara03965/LeetCode/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/swara03965/LeetCode/tree/master/0367-valid-perfect-square) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/swara03965/LeetCode/tree/master/3820-number-of-unique-xor-triplets-ii) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/swara03965/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/swara03965/LeetCode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/swara03965/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/swara03965/LeetCode/tree/master/3820-number-of-unique-xor-triplets-ii) |
@@ -257,4 +259,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0567-permutation-in-string](https://github.com/swara03965/LeetCode/tree/master/0567-permutation-in-string) |
+## Recursion
+|  |
+| ------- |
+| [0231-power-of-two](https://github.com/swara03965/LeetCode/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
