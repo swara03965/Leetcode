@@ -1,5 +1,9 @@
 class Solution {
     public int climbStairs(int n) {
+        if (n <= 2) {
+            return n;
+        }
+        
         int a = 0; 
         int b = 1;
         int c = 0;
@@ -9,6 +13,6 @@ class Solution {
             a = b;
             b = c;
         }
-        return c;
+        return b;
     }
 }
