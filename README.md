@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/swara03965/LeetCode/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/swara03965/LeetCode/tree/master/0041-first-missing-positive) |
+| [0202-happy-number](https://github.com/swara03965/LeetCode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/swara03965/LeetCode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/swara03965/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0567-permutation-in-string](https://github.com/swara03965/LeetCode/tree/master/0567-permutation-in-string) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/swara03965/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/swara03965/LeetCode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/swara03965/LeetCode/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/swara03965/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/swara03965/LeetCode/tree/master/0344-reverse-string) |
 | [0541-reverse-string-ii](https://github.com/swara03965/LeetCode/tree/master/0541-reverse-string-ii) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/swara03965/LeetCode/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/swara03965/LeetCode/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/swara03965/LeetCode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/swara03965/LeetCode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/swara03965/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/swara03965/LeetCode/tree/master/0268-missing-number) |
 | [0367-valid-perfect-square](https://github.com/swara03965/LeetCode/tree/master/0367-valid-perfect-square) |
@@ -289,6 +292,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## KnuthÃÂ¢ÃÂÃÂMorrisÃÂ¢ÃÂÃÂPratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## BoyerÃÂ¢ÃÂÃÂMoore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## KnuthÃ¢ÂÂMorrisÃ¢ÂÂPratt Algorithm
 |  |
 | ------- |
@@ -297,12 +308,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## KnuthâMorrisâPratt Algorithm
+## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## BoyerâMoore String-Search Algorithm
-|  |
-| ------- |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0202-happy-number](https://github.com/swara03965/LeetCode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
