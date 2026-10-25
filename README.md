@@ -289,6 +289,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## KnuthÃ¢ÂÂMorrisÃ¢ÂÂPratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## BoyerÃ¢ÂÂMoore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## KnuthâMorrisâPratt Algorithm
 |  |
 | ------- |
