@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/swara03965/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/swara03965/LeetCode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/swara03965/LeetCode/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/swara03965/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/swara03965/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/swara03965/LeetCode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/swara03965/LeetCode/tree/master/0070-climbing-stairs) |
@@ -277,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/swara03965/LeetCode/tree/master/0050-powx-n) |
 | [0231-power-of-two](https://github.com/swara03965/LeetCode/tree/master/0231-power-of-two) |
 | [1013-fibonacci-number](https://github.com/swara03965/LeetCode/tree/master/1013-fibonacci-number) |
 ## Memoization
@@ -292,19 +294,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## KnuthÃÂÃÂ¢ÃÂÃÂÃÂÃÂMorrisÃÂÃÂ¢ÃÂÃÂÃÂÃÂPratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## BoyerÃÂÃÂ¢ÃÂÃÂÃÂÃÂMoore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## KnuthÃÂ¢ÃÂÃÂMorrisÃÂ¢ÃÂÃÂPratt Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 ## BoyerÃÂ¢ÃÂÃÂMoore String-Search Algorithm
-|  |
-| ------- |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## KnuthÃ¢ÂÂMorrisÃ¢ÂÂPratt Algorithm
-|  |
-| ------- |
-| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
-## BoyerÃ¢ÂÂMoore String-Search Algorithm
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/swara03965/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
