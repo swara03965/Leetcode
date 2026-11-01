@@ -1,34 +1,70 @@
 class Solution {
+
+    static int solveRecursion(int[] nums,int target,int start,int end){
+        //Base Case
+        if(start>end){
+            return -1;
+        }
+
+        int mid = start + (end - start) / 2;
+
+        if (nums[mid] == target) {
+            return mid;
+        }
+
+            // Left half is sorted
+        if (nums[start] <= nums[mid]) {
+            if (nums[start] <= target && target < nums[mid]) {
+                end = mid - 1;
+        } else {
+                start = mid + 1;
+            }
+        }
+
+            // Right half is sorted
+        else {
+            if (nums[mid] < target && target <= nums[end]) {
+                start = mid + 1;
+        } else {
+                end = mid - 1;
+            }
+        }
+
+        return solveRecursion(nums,target,start,end);
+    }
     public int search(int[] nums, int target) {
         int start = 0;
         int end = nums.length - 1;
 
-        while (start <= end) {
-            int mid = start + (end - start) / 2;
+        int ans = solveRecursion(nums,target,start,end);
+        return ans;
 
-            if (nums[mid] == target) {
-                return mid;
-            }
+        // while (start <= end) {
+            // int mid = start + (end - start) / 2;
 
-            // Left half is sorted
-            if (nums[start] <= nums[mid]) {
-                if (nums[start] <= target && target < nums[mid]) {
-                    end = mid - 1;
-                } else {
-                    start = mid + 1;
-                }
-            }
+            // if (nums[mid] == target) {
+            //     return mid;
+            // }
 
-            // Right half is sorted
-            else {
-                if (nums[mid] < target && target <= nums[end]) {
-                    start = mid + 1;
-                } else {
-                    end = mid - 1;
-                }
-            }
-        }
+            // // Left half is sorted
+            // if (nums[start] <= nums[mid]) {
+            //     if (nums[start] <= target && target < nums[mid]) {
+            //         end = mid - 1;
+            //     } else {
+            //         start = mid + 1;
+            //     }
+            // }
 
-        return -1;
+            // // Right half is sorted
+            // else {
+            //     if (nums[mid] < target && target <= nums[end]) {
+            //         start = mid + 1;
+            //     } else {
+            //         end = mid - 1;
+            //     }
+            // }
+        // }
+
+        // return -1;
     }
 }
