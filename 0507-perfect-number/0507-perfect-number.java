@@ -6,7 +6,7 @@ class Solution {
             return false;
         }
 
-    for(int i = 2; i < num/i; i++){
+    for(int i = 2; i <= num/i; i++){
         if(num % i == 0){
             sum += i;
 
