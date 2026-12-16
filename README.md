@@ -55,4 +55,16 @@
 | ------- |
 | [0136-single-number](https://github.com/swara03965/Leetcode/tree/master/0136-single-number) |
 | [3428-find-the-xor-of-numbers-which-appear-twice](https://github.com/swara03965/Leetcode/tree/master/3428-find-the-xor-of-numbers-which-appear-twice) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/swara03965/Leetcode/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/swara03965/Leetcode/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/swara03965/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
