@@ -6,10 +6,12 @@
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/swara03965/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/swara03965/Leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 ## Math
 |  |
 | ------- |
 | [0507-perfect-number](https://github.com/swara03965/LeetCode/tree/master/0507-perfect-number) |
+| [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/swara03965/Leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
 | ------- |
