@@ -7,6 +7,7 @@
 | [0037-sudoku-solver](https://github.com/swara03965/Leetcode/tree/master/0037-sudoku-solver) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/swara03965/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [3428-find-the-xor-of-numbers-which-appear-twice](https://github.com/swara03965/Leetcode/tree/master/3428-find-the-xor-of-numbers-which-appear-twice) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/swara03965/Leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 ## Math
 |  |
@@ -18,6 +19,7 @@
 | ------- |
 | [0037-sudoku-solver](https://github.com/swara03965/Leetcode/tree/master/0037-sudoku-solver) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [3428-find-the-xor-of-numbers-which-appear-twice](https://github.com/swara03965/Leetcode/tree/master/3428-find-the-xor-of-numbers-which-appear-twice) |
 ## Two Pointers
 |  |
 | ------- |
@@ -46,4 +48,8 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/swara03965/Leetcode/tree/master/0037-sudoku-solver) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3428-find-the-xor-of-numbers-which-appear-twice](https://github.com/swara03965/Leetcode/tree/master/3428-find-the-xor-of-numbers-which-appear-twice) |
 <!---LeetCode Topics End-->
