@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0507-perfect-number](https://github.com/swara03965/LeetCode/tree/master/0507-perfect-number) |
+| [2752-sum-multiples](https://github.com/swara03965/Leetcode/tree/master/2752-sum-multiples) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/swara03965/Leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
