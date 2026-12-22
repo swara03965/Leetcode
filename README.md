@@ -8,6 +8,7 @@
 | [0136-single-number](https://github.com/swara03965/Leetcode/tree/master/0136-single-number) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/swara03965/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [1574-maximum-product-of-two-elements-in-an-array](https://github.com/swara03965/Leetcode/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/swara03965/Leetcode/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 | [3428-find-the-xor-of-numbers-which-appear-twice](https://github.com/swara03965/Leetcode/tree/master/3428-find-the-xor-of-numbers-which-appear-twice) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/swara03965/Leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
@@ -37,6 +38,7 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [1574-maximum-product-of-two-elements-in-an-array](https://github.com/swara03965/Leetcode/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/swara03965/Leetcode/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 ## Backtracking
 |  |
@@ -71,4 +73,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/swara03965/Leetcode/tree/master/0020-valid-parentheses) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1574-maximum-product-of-two-elements-in-an-array](https://github.com/swara03965/Leetcode/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
 <!---LeetCode Topics End-->
