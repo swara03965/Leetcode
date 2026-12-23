@@ -77,4 +77,12 @@
 |  |
 | ------- |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/swara03965/Leetcode/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/swara03965/Leetcode/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/swara03965/Leetcode/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
