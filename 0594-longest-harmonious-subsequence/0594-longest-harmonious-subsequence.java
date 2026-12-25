@@ -8,16 +8,22 @@ class Solution {
         int maxLength = 0;
 
         while(right < nums.length){
-            if(nums[right] - nums[left] == 1){
-                maxLength = Math.max(maxLength, right - left + 1);
-            }
+        
             if(nums[right] - nums[left] > 1){
                 left++;
             }
             else{
+                if(nums[right] - nums[left] == 1){
+                maxLength = Math.max(maxLength, right - left + 1);
+            }
                 right++;
             }
+
         }
         return maxLength;
+
+        //hashmap
+
+
     }
 }
