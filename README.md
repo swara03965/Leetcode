@@ -9,6 +9,7 @@
 | [0219-contains-duplicate-ii](https://github.com/swara03965/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/swara03965/LeetCode/tree/master/0485-max-consecutive-ones) |
+| [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/swara03965/Leetcode/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/swara03965/Leetcode/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 | [3428-find-the-xor-of-numbers-which-appear-twice](https://github.com/swara03965/Leetcode/tree/master/3428-find-the-xor-of-numbers-which-appear-twice) |
@@ -25,6 +26,7 @@
 | [0037-sudoku-solver](https://github.com/swara03965/Leetcode/tree/master/0037-sudoku-solver) |
 | [0219-contains-duplicate-ii](https://github.com/swara03965/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/swara03965/Leetcode/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 | [3428-find-the-xor-of-numbers-which-appear-twice](https://github.com/swara03965/Leetcode/tree/master/3428-find-the-xor-of-numbers-which-appear-twice) |
 ## Two Pointers
@@ -40,6 +42,7 @@
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
+| [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/swara03965/Leetcode/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/swara03965/Leetcode/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 ## Backtracking
@@ -91,4 +94,9 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/swara03965/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
+## Counting
+|  |
+| ------- |
+| [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 <!---LeetCode Topics End-->
