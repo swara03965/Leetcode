@@ -35,6 +35,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/swara03965/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/swara03965/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/swara03965/Leetcode/tree/master/2581-divide-players-into-teams-of-equal-skill) |
@@ -91,6 +92,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/swara03965/Leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/swara03965/Leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/swara03965/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0206-reverse-linked-list](https://github.com/swara03965/Leetcode/tree/master/0206-reverse-linked-list) |
