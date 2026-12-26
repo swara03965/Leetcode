@@ -14,6 +14,7 @@
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/swara03965/Leetcode/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 | [3428-find-the-xor-of-numbers-which-appear-twice](https://github.com/swara03965/Leetcode/tree/master/3428-find-the-xor-of-numbers-which-appear-twice) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/swara03965/Leetcode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
+| [4212-toggle-light-bulbs](https://github.com/swara03965/Leetcode/tree/master/4212-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -29,6 +30,7 @@
 | [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/swara03965/Leetcode/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 | [3428-find-the-xor-of-numbers-which-appear-twice](https://github.com/swara03965/Leetcode/tree/master/3428-find-the-xor-of-numbers-which-appear-twice) |
+| [4212-toggle-light-bulbs](https://github.com/swara03965/Leetcode/tree/master/4212-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -45,6 +47,7 @@
 | [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/swara03965/Leetcode/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/swara03965/Leetcode/tree/master/2581-divide-players-into-teams-of-equal-skill) |
+| [4212-toggle-light-bulbs](https://github.com/swara03965/Leetcode/tree/master/4212-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
@@ -99,4 +102,8 @@
 |  |
 | ------- |
 | [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
+## Simulation
+|  |
+| ------- |
+| [4212-toggle-light-bulbs](https://github.com/swara03965/Leetcode/tree/master/4212-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
