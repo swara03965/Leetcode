@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/swara03965/Leetcode/tree/master/0037-sudoku-solver) |
+| [0042-trapping-rain-water](https://github.com/swara03965/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0136-single-number](https://github.com/swara03965/Leetcode/tree/master/0136-single-number) |
 | [0219-contains-duplicate-ii](https://github.com/swara03965/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
@@ -34,6 +35,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/swara03965/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/swara03965/Leetcode/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 ## Binary Search
@@ -77,6 +79,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/swara03965/Leetcode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/swara03965/Leetcode/tree/master/0042-trapping-rain-water) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -106,4 +109,12 @@
 |  |
 | ------- |
 | [4212-toggle-light-bulbs](https://github.com/swara03965/Leetcode/tree/master/4212-toggle-light-bulbs) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/swara03965/Leetcode/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/swara03965/Leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
