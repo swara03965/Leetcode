@@ -27,6 +27,7 @@
 | ------- |
 | [0037-sudoku-solver](https://github.com/swara03965/Leetcode/tree/master/0037-sudoku-solver) |
 | [0219-contains-duplicate-ii](https://github.com/swara03965/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0242-valid-anagram](https://github.com/swara03965/Leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/swara03965/Leetcode/tree/master/2581-divide-players-into-teams-of-equal-skill) |
@@ -46,6 +47,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0242-valid-anagram](https://github.com/swara03965/Leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 | [1574-maximum-product-of-two-elements-in-an-array](https://github.com/swara03965/Leetcode/tree/master/1574-maximum-product-of-two-elements-in-an-array) |
@@ -76,6 +78,7 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/swara03965/Leetcode/tree/master/0020-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/swara03965/Leetcode/tree/master/0242-valid-anagram) |
 ## Stack
 |  |
 | ------- |
