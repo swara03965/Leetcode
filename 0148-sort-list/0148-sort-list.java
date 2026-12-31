@@ -14,7 +14,7 @@ class Solution {
                 right = right.next;
                 tail = tail.next;
             }
-
+        }
             if(left != null){
                 tail.next = left;
             }
@@ -22,8 +22,6 @@ class Solution {
             else{
                 tail.next = right;
             }
-        }
-
         return dummy.next;
     }
     public ListNode sortList(ListNode head) {
