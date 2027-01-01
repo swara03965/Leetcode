@@ -8,6 +8,7 @@
 | [0042-trapping-rain-water](https://github.com/swara03965/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0136-single-number](https://github.com/swara03965/Leetcode/tree/master/0136-single-number) |
 | [0219-contains-duplicate-ii](https://github.com/swara03965/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0229-majority-element-ii](https://github.com/swara03965/Leetcode/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0485-max-consecutive-ones](https://github.com/swara03965/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
@@ -27,6 +28,7 @@
 | ------- |
 | [0037-sudoku-solver](https://github.com/swara03965/Leetcode/tree/master/0037-sudoku-solver) |
 | [0219-contains-duplicate-ii](https://github.com/swara03965/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0229-majority-element-ii](https://github.com/swara03965/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/swara03965/Leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
@@ -49,6 +51,7 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/swara03965/Leetcode/tree/master/0148-sort-list) |
+| [0229-majority-element-ii](https://github.com/swara03965/Leetcode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/swara03965/Leetcode/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/swara03965/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
@@ -115,6 +118,7 @@
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/swara03965/Leetcode/tree/master/0229-majority-element-ii) |
 | [0594-longest-harmonious-subsequence](https://github.com/swara03965/Leetcode/tree/master/0594-longest-harmonious-subsequence) |
 ## Simulation
 |  |
@@ -136,4 +140,8 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/swara03965/Leetcode/tree/master/0148-sort-list) |
+## BoyerâMoore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/swara03965/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
