@@ -140,6 +140,10 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/swara03965/Leetcode/tree/master/0148-sort-list) |
+## BoyerÃ¢ÂÂMoore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/swara03965/Leetcode/tree/master/0229-majority-element-ii) |
 ## BoyerâMoore Majority Vote Algorithm
 |  |
 | ------- |
